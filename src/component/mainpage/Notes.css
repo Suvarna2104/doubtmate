@@ -1,0 +1,84 @@
+/* Container for main content */
+.notes-container {
+  display: flex;
+  flex-direction: column; /* Stack elements in column */
+  padding: 20px;
+  background-color: #89d4f1;
+  min-height: 100vh;
+}
+
+/* Main content styles */
+.main-content {
+  flex-grow: 1; /* Occupy the remaining space */
+  padding: 20px;
+  background-color: #89d4f1;
+  min-height: 100vh;
+}
+
+/* Title styles */
+.main-content h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+
+/* Search and Filter Bar */
+.search-filter-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  padding: 10px;
+  font-size: 1rem;
+  width: 300px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.filter-dropdown {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Floating button for adding new notes */
+.floating-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  z-index: 1000;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.floating-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .notes-container {
+    flex-direction: column; /* Stack elements in column */
+  }
+
+  .main-content {
+    width: 100%; /* Full width for the main content */
+  }
+}
